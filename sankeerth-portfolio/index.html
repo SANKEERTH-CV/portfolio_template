@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en" class="is-booting">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SANKEERTH C V — AI Engineer · Data Scientist · Full-Stack Developer</title>
+  <meta name="description"
+    content="Portfolio of Sankeerth C V — BTech AI & Data Science student, AI Engineer, Data Scientist & Full-Stack Developer.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="public/favicon.ico">
+
+  <link rel="preload" href="public/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="public/fonts/oswald-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="public/fonts/oswald-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="src/styles/app.css">
+  <link rel="stylesheet" href="src/styles/universe.css">
+  <link rel="stylesheet" href="src/styles/chrono.css">
+  <link rel="stylesheet" href="src/styles/projects.css">
+  <link rel="stylesheet" href="src/styles/finale.css">
+</head>
+
+<body id="top">
+
+  <h1 class="sr-only">SANKEERTH C V — AI Engineer, Data Scientist, Full-Stack Developer.</h1>
+
+  <!-- Persistent Fixed Header + Mobile Menu across all scenes -->
+  <header class="hdr" id="hdr">
+    <svg class="hdr__rule" id="hdrRule" aria-hidden="true" preserveAspectRatio="none">
+      <polyline id="hdrRulePath" fill="none" stroke="currentColor" stroke-width="1.25"
+        vector-effect="non-scaling-stroke" />
+    </svg>
+
+    <a class="hdr__mark" href="#top" data-nav="top" aria-label="Sankeerth C V, home">
+      <span class="mark-word">SANKEERTH</span>
+    </a>
+
+    <span class="hdr__div" aria-hidden="true"></span>
+
+    <p class="hdr__roles">
+      <span>AI Engineer</span><span>Data Scientist</span><span>Full-Stack</span>
+    </p>
+
+    <nav class="hdr__nav" aria-label="Primary">
+      <ul>
+        <li><a href="#top" class="is-active" data-nav="top">Home</a></li>
+        <li><a href="#universe" data-nav="universe">Skills</a></li>
+        <li><a href="#chrono" data-nav="chrono">About</a></li>
+        <li><a href="#gallery" data-nav="gallery">Projects</a></li>
+        <li><a href="#contact" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hdr__meta">
+      <span class="hdr__metaLabel">Portfolio — MMXXVI</span>
+      <span class="hdr__pips" aria-hidden="true"><i></i><i></i><i></i></span>
+    </div>
+
+    <button class="hdr__burger" id="burger" aria-expanded="false" aria-controls="menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Primary, expanded" hidden>
+    <ul>
+      <li><a href="#top" class="is-active" data-nav="top">Home</a></li>
+      <li><a href="#universe" data-nav="universe">Skills</a></li>
+      <li><a href="#chrono" data-nav="chrono">About</a></li>
+      <li><a href="#gallery" data-nav="gallery">Projects</a></li>
+      <li><a href="#contact" data-nav="contact">Contact</a></li>
+    </ul>
+    <p class="menu__tag">••• Visions — Welcome to my world •••</p>
+  </nav>
+
+  <!-- Scene 1: Fixed Hero WebGL Stage -->
+  <div class="stage-wrap">
+    <canvas id="stage" aria-hidden="true"></canvas>
+
+    <div class="furniture" aria-hidden="true">
+      <p class="welcome" id="welcome">
+        <b class="welcome__dots">•••</b>
+        <span class="welcome__text">Visions — Welcome to my world</span>
+        <b class="welcome__dots">•••</b>
+      </p>
+
+      <p class="chip chip--artist" id="chipArtist"><span>•AI &amp; Data Science•</span></p>
+      <p class="chip chip--legend" id="chipLegend"><span>•Sankeerth C V•</span></p>
+
+      <div class="hero-beat" id="heroBeat">
+        <span class="hero-beat__a">Digital Experiences Redefined</span>
+        <span class="hero-beat__b">&ldquo;We craft stories that move you.&rdquo;</span>
+      </div>
+
+      <div class="arrows arrows--l" id="arrowsL"></div>
+      <div class="arrows arrows--r" id="arrowsR"></div>
+      <div class="grid-dots grid-dots--br" id="dotsBR"></div>
+    </div>
+
+    <div class="boot" id="boot">
+      <div class="boot__bar"><i id="bootFill"></i></div>
+      <button class="boot__enter" id="bootEnter" hidden>
+        <span>Enter</span>
+      </button>
+    </div>
+
+    <noscript>
+      <div class="fallback">
+        <p>SANKEERTH</p>
+        <small>AI Engineer · Data Scientist · Full-Stack Developer</small>
+      </div>
+    </noscript>
+  </div>
+
+  <main class="flow">
+    <!-- Reserves scroll travel for Scene 1's portrait sequence scrub (000..119) -->
+    <div class="hero-spacer" aria-hidden="true"></div>
+
+    <!-- ==================================================================== -->
+    <!-- Scene 2: Skills & Expertise Universe (Procedural 3D WebGL + Matrix)  -->
+    <!-- ==================================================================== -->
+    <section class="universe" id="universe" aria-labelledby="uniTitle">
+      <div class="universe__pin">
+        <canvas id="uniStage" aria-hidden="true"></canvas>
+
+        <header class="universe__title" id="uniTitle">
+          <p class="universe__over">Scene 02 — Skills &amp; Expertise</p>
+          <h2 class="universe__name">The Tech<br>Universe</h2>
+          <p class="universe__sub">Python · Django · React · Next.js · AI Agents · LLMs</p>
+        </header>
+
+        <div class="universe__hud">
+          <p class="universe__active" id="uniActiveSkill" aria-live="polite"></p>
+          <button class="universe__btn" id="skillsToggle" type="button" aria-expanded="false"
+            aria-controls="skillsMatrix">
+            View Full Skill Matrix
+          </button>
+        </div>
+
+        <div class="skills-matrix" id="skillsMatrix" hidden>
+          <div class="skills-matrix__head">
+            <h3>Skills &amp; Expertise</h3>
+            <button class="skills-matrix__close" id="skillsClose" type="button">Close</button>
+          </div>
+          <div class="skills-matrix__grid" id="skillsMatrixGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- Scene 3: About, Education & Experience (Time Machine Arc)            -->
+    <!-- ==================================================================== -->
+    <section class="chrono" id="chrono" aria-labelledby="chronoTitle">
+      <div class="chrono__pin">
+        <canvas id="chronoStage" aria-hidden="true"></canvas>
+
+        <h2 class="chrono__title" id="chronoTitle">
+          <span>About</span><span>Experience</span><span>&amp;</span><span>Education</span>
+        </h2>
+        <p class="chrono__rail" aria-hidden="true">
+          <i></i>
+          <span>SSLC 2021</span><span>+1 / +2 (2022–24)</span><span>BTech 1st Yr</span>
+          <span>BTech 2nd Yr</span><span>BTech 3rd Yr</span>
+          <i></i>
+        </p>
+
+        <p class="chrono__hint" aria-hidden="true">
+          Move<br>to travel<br>the timeline<i></i>
+        </p>
+        <p class="chrono__note chrono__note--bl" aria-hidden="true">
+          S.A.B.T.M.H.S.S Thayineri<br>SSLC (2021)<br>+1 &amp; +2 (2022–2024)
+        </p>
+        <p class="chrono__note chrono__note--br" aria-hidden="true">
+          SNGCET Payyanur<br>BTech AI &amp; DS<br>2024 – 2026<i></i>
+        </p>
+
+        <div class="chrono__deck" id="chronoDeck"></div>
+        <canvas id="chronoFront" aria-hidden="true"></canvas>
+
+        <div class="chrono__actions">
+          <p class="chrono__detail" id="chronoDetail">
+            BTech AI &amp; DS 3rd Year (2026) at SNGCET Payyanur — S.A.B.T.M.H.S.S Thayineri Alumni
+          </p>
+          <button class="chrono__bioBtn" id="aboutToggle" type="button" aria-expanded="false"
+            aria-controls="aboutModal">
+            Read Full About, Experience &amp; Education
+          </button>
+        </div>
+
+        <div class="about-modal" id="aboutModal" hidden>
+          <div class="about-modal__inner">
+            <div class="about-modal__top">
+              <div>
+                <h3>Hi, I’m Sankeerth C V</h3>
+                <p class="about-modal__role">Aspiring AI Engineer / Data Scientist &amp; Full-Stack Developer</p>
+              </div>
+              <button class="about-modal__close" id="aboutClose" type="button">Close</button>
+            </div>
+
+            <div class="about-modal__bio">
+              <p>
+                An enthusiastic <strong>BTech Artificial Intelligence &amp; Data Science</strong> student at
+                <strong>SNGCET Payyanur</strong> (KTU) with a strong foundation in machine learning, AI agents, and web
+                technologies. I am passionate about solving real-world problems by merging data science with modern web
+                frameworks like Django and React.
+              </p>
+              <p>
+                My goal is to build intelligent systems that drive impact, from AI-powered RAG chatbots to real-time
+                multiplayer web applications.
+              </p>
+            </div>
+
+            <div class="about-modal__grid">
+              <article class="about-card">
+                <h4>BTech – Artificial Intelligence &amp; Data Science</h4>
+                <p class="about-card__org">SNGCET Payyanur (KTU) · 2024 – Present</p>
+                <p>Started in 2024 (1st Year), progressed through 2025 (2nd Year), currently in 2026 (3rd Year).
+                  Participant – MSME Idea Hackathon.</p>
+                <div class="about-tags">
+                  <span>AI</span><span>Machine Learning</span><span>Data Science</span><span>Web Dev</span>
+                </div>
+              </article>
+              <article class="about-card">
+                <h4>Higher Secondary (+1, +2) &amp; SSLC</h4>
+                <p class="about-card__org">S.A.B.T.M.H.S.S Thayineri · 2021 – 2024</p>
+                <p>Higher Secondary (+1, +2) from 2022 to 2024 and SSLC completed in 2021 at S.A.B.T.M.H.S.S Thayineri.
+                </p>
+              </article>
+              <article class="about-card">
+                <h4>AI Intern</h4>
+                <p class="about-card__org">NOVOLO AI &amp; AccelerateX</p>
+                <p>Gained hands-on experience in AI, Machine Learning, and Deep Learning applications, working with
+                  US-based AI companies.</p>
+              </article>
+              <article class="about-card">
+                <h4>Data Science Intern</h4>
+                <p class="about-card__org">Rounded Professional Program</p>
+                <p>Worked on applying SQL and machine learning techniques to real-world datasets, gaining hands-on
+                  experience in data preprocessing and model evaluation.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== -->
+    <!-- Scene 4: Selected Works (3D Projects Amphitheater)                   -->
+    <!-- ==================================================================== -->
+    <section class="gallery" id="gallery" aria-labelledby="galleryTitle">
+      <div class="gallery__pin">
+        <canvas id="galleryStage" aria-hidden="true"></canvas>
+
+        <div class="gallery__world">
+          <div class="gallery__deck" id="galleryDeck"></div>
+          <img class="gallery__person" id="galleryPerson" src="public/tex/figure.png" alt="" draggable="false">
+        </div>
+
+        <h2 class="g-label g-label--projects" id="galleryTitle">Selected Works</h2>
+        <p class="g-label g-label--ideas" aria-hidden="true">
+          RAG Systems<br>AI Agents<br>Full-Stack<br><b>9 GitHub Works</b>
+        </p>
+        <p class="g-label g-label--scroll" aria-hidden="true">
+          Hover<br>Explore<br>Launch Repo
+        </p>
+        <p class="g-label g-label--real" aria-hidden="true">
+          SANKEERTH-CV<br>GitHub Archive
+        </p>
+        <p class="g-label g-label--tomorrow" aria-hidden="true">
+          Intelligent Systems<br>Turning Data<br>Into Solutions
+        </p>
+        <span class="g-label g-label--num" id="galleryNum" aria-hidden="true">01</span>
+
+        <div class="gallery__hud">
+          <button class="gallery__btn" id="projectsToggle" type="button" aria-expanded="false"
+            aria-controls="projectsModal">
+            View All 9 GitHub Works
+          </button>
+        </div>
+
+        <div class="projects-modal" id="projectsModal" hidden>
+          <div class="projects-modal__head">
+            <h3>Selected Works — GitHub Archive (9)</h3>
+            <button class="projects-modal__close" id="projectsClose" type="button">Close</button>
+          </div>
+          <div class="projects-modal__grid" id="projectsGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================== -->
+  <!-- Scene 5: Closing Finale + Interactive Contact Stage                    -->
+  <!-- ====================================================================== -->
+  <footer class="fin" id="fin" aria-label="Closing and Contact">
+    <div class="fin__pin" id="contact">
+      <h2 class="sr-only">Sankeerth C V — Contact</h2>
+
+      <div class="fin__stage1" id="finStage1">
+        <canvas id="finBack" aria-hidden="true"></canvas>
+        <canvas id="finMan" aria-hidden="true"></canvas>
+
+        <p class="f-cap f-cap--tl" aria-hidden="true">
+          AI Engineer<br>Data Scientist<br>Full-Stack<br>Developer
+        </p>
+        <blockquote class="f-cap f-cap--quote">
+          &ldquo;Building<br>Intelligent<br>Systems That<br>Drive Impact.&rdquo;
+        </blockquote>
+        <p class="f-cap f-cap--blw" aria-hidden="true">SNGCET Payyanur<br>BTech AI &amp; DS · KTU</p>
+        <p class="f-cap f-cap--tr" aria-hidden="true">
+          Scroll Down<br>To Connect<br>&amp; Collaborate
+        </p>
+        <p class="f-cap f-cap--br" aria-hidden="true">Code<br>Train<br>Deploy<br>Repeat</p>
+      </div>
+
+      <div class="fin__dim" id="finDim" aria-hidden="true"></div>
+
+      <!-- Frame 2: Slides in from the left with the Formspark Contact Form -->
+      <section class="fin__frame2" id="finFrame2" aria-label="Get in Touch">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2 class="contact-title">Get in Touch</h2>
+            <p class="contact-lead">
+              I’m open to <b>internships, collaborations, research opportunities</b>,
+              and freelance projects related to AI, data science, and web development.
+            </p>
+
+            <div class="contact-cards">
+              <a class="contact-card" href="mailto:sankeerthcv76@gmail.com">
+                <small>Email</small>
+                <span>sankeerthcv76@gmail.com</span>
+              </a>
+
+              <div class="contact-row">
+                <a class="contact-card" href="https://www.linkedin.com/in/sankeerth-c-v-thayyineri" target="_blank"
+                  rel="noopener noreferrer">
+                  <small>LinkedIn</small>
+                  <span>in/sankeerth-c-v-thayyineri</span>
+                </a>
+                <a class="contact-card" href="https://github.com/SANKEERTH-CV" target="_blank"
+                  rel="noopener noreferrer">
+                  <small>GitHub</small>
+                  <span>github.com/SANKEERTH-CV</span>
+                </a>
+              </div>
+
+              <div class="contact-card">
+                <small>Location</small>
+                <span>India</span>
+              </div>
+            </div>
+
+            <blockquote class="contact-quote">
+              &ldquo;Building intelligent systems that turn data into impactful solutions.&rdquo;
+            </blockquote>
+          </div>
+
+          <div class="contact-panel">
+            <div class="contact-success" id="contactSuccess" hidden>
+              <div class="contact-success__badge">✓</div>
+              <h3>Message Sent!</h3>
+              <p>Thanks for reaching out! I'll get back to you shortly.</p>
+              <button class="contact-reset" id="contactReset" type="button">Send Another Message</button>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+              <div class="contact-error" id="contactError" hidden></div>
+
+              <div class="contact-field">
+                <label for="cName">Full Name</label>
+                <input id="cName" name="name" type="text" required placeholder="John Doe">
+              </div>
+
+              <div class="contact-field">
+                <label for="cEmail">Email Address</label>
+                <input id="cEmail" name="email" type="email" required placeholder="sankeerthcv76@gmail.com">
+              </div>
+
+              <div class="contact-field">
+                <label for="cSubject">Subject</label>
+                <input id="cSubject" name="subject" type="text" required placeholder="Project Collaboration">
+              </div>
+
+              <div class="contact-field">
+                <label for="cMessage">Message</label>
+                <textarea id="cMessage" name="message" required rows="4"
+                  placeholder="Tell me about your project..."></textarea>
+              </div>
+
+              <button class="contact-submit" id="contactSubmit" type="submit">
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <div class="fin__bar">
+        <a href="#contact" data-nav="contact">Contact</a>
+        <nav class="fin__soc" aria-label="Social">
+          <a href="mailto:sankeerthcv76@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/sankeerth-c-v-thayyineri" target="_blank"
+            rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/SANKEERTH-CV" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+        <small class="fin__c">&copy; 2026 Sankeerth C V &mdash; All rights reserved</small>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+
+</html>

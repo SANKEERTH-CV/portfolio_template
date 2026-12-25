@@ -1,0 +1,13 @@
+{
+  "name": "sankeerth-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cinematic WebGL portfolio for Sankeerth C V",
+  "scripts": {
+    "dev": "node serve.mjs 5173"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
